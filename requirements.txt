@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+scikit-learn
+nltk
+spacy
+lightgbm
+torch
+transformers
+
