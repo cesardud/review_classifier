@@ -14,24 +14,38 @@ El reto técnico es alcanzar un valor **F1-score de al menos 0.85** en la detecc
     * LR con spaCy.
     * LightGBM (LGBMClassifier) con spaCy.
   
+### 🛠️ Tecnologías y herramientas
+A continuación se presenta una lista de las principales tecnologías, librerías y algoritmos empleados:
+
+### Librerías y Lenguajes
+* **Lenguajes:** Python 3, R.
+* **Core Data:** Pandas, NumPy, Scikit-learn.
+* **Visualización:** Matplotlib, Seaborn, Plotly.
+* **NLP & Boost:** NLTK, spaCy, Streamlit (para posible *deployment*), LightGBM.
+
+### Algoritmos y Modelos
+* **Clasificación:** Regresión Logística (LR), Árbol de Decisión, Bosque Aleatorio, Boosting (CatBoost).
+* [cite_start]**Deep Learning:** BERT (probado en una muestra reducida debido a restricciones de recursos)[cite: 74].
 
 
 ### 🧠 Conclusiones y Aplicación Práctica
 
 [cite_start]Tras la evaluación, los modelos LR y LGBM demostraron ser satisfactorios[cite: 51, 56].
 
-| Modelo | Preprocesamiento | Métrica F1 (Test) | Resultado |
-| Modelo 1 | Dummy Classifier | (llenar) | Modelo base |
-| **Modelo 2** | NLTK | **0.88** | **CUMPLIÓ LA META** |
-| Modelo 3 | spaCy | 0.88 | CUMPLIÓ LA META |
-| Modelo 4 | LGBM | 0.86 | CUMPLIÓ LA META |
+| Modelo | Preprocesamiento | Métrica F1 (Test) | Accuracy (Test) | Resultado |
+| :--- | :--- | :--- | :--- | :--- |
+| Modelo 1 | Dummy Classifier | **0.00** | 0.50 | [cite_start]Modelo de referencia [cite: 36] |
+| **Modelo 2** | NLTK + TF-IDF | **0.88** | 0.88 | [cite_start]**RECOMENDADO** [cite: 39] |
+| Modelo 3 | spaCy + TF-IDF | 0.88 | 0.88 | [cite_start]CUMPLIÓ LA META [cite: 51] |
+| Modelo 4 | spaCy + LGBM | 0.86 | 0.86 | [cite_start]CUMPLIÓ LA META [cite: 56] |
+
 
 [cite_start]**Modelo Recomendado:** El **Modelo 2 (NLTK + LR)** fue seleccionado debido a que, a pesar de obtener el mismo resultado F1 de 0.88 que el modelo con spaCy, representó un **menor costo computacional** y una mayor sencillez[cite: 51].
 
 [cite_start]**Aplicación Práctica:** Este sistema permite a Film Junky Union filtrar automáticamente grandes volúmenes de reseñas, mejorando la moderación de la plataforma y la experiencia del usuario, con una **precisión de clasificación del 88%**[cite: 39].
 
 
-### 🛠️ Requisitos
+### Requisitos
 
 Instala los paquetes necesarios con:
 
