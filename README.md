@@ -6,10 +6,10 @@ El reto técnico es alcanzar un valor **F1-score de al menos 0.85** en la detecc
 
 ### 📚 Metodología y Análisis
 
-1.  [cite_start]**Datos:** Se utilizó un conjunto de datos de reseñas de películas de IMDB, ya etiquetado como positivo (1) o negativo (0)[cite: 2]. [cite_start]El análisis exploratorio (EDA) confirmó que el conjunto de datos estaba **perfectamente balanceado**, con un número casi idéntico de críticas positivas y negativas, lo cual simplificó la fase de modelado[cite: 18].
-2.  [cite_start]**Preprocesamiento:** Se normalizó el corpus de texto (minúsculas, limpieza de caracteres especiales)[cite: 22]. [cite_start]Se exploraron dos técnicas clave de tokenización/lematización: **NLTK** (Natural Language Toolkit) y **spaCy**[cite: 37, 47].
-3.  [cite_start]**Vectorización:** Se empleó la técnica **TF-IDF** (Frecuencia de Término - Frecuencia Inversa de Documento) para convertir el texto limpio en características numéricas aptas para los modelos de Machine Learning[cite: 34].
-4.  [cite_start]**Modelado y Evaluación:** Se entrenaron y compararon cuatro modelos principales contra un modelo *Dummy* de referencia[cite: 35, 37]:
+1.  **Datos:** Se utilizó un conjunto de datos de reseñas de películas de IMDB, ya etiquetado como positivo (1) o negativo (0)[cite: 2]. [cite_start]El análisis exploratorio (EDA) confirmó que el conjunto de datos estaba **perfectamente balanceado**, con un número casi idéntico de críticas positivas y negativas, lo cual simplificó la fase de modelado[cite: 18].
+2.  **Preprocesamiento:** Se normalizó el corpus de texto (minúsculas, limpieza de caracteres especiales)[cite: 22]. [cite_start]Se exploraron dos técnicas clave de tokenización/lematización: **NLTK** (Natural Language Toolkit) y **spaCy**[cite: 37, 47].
+3.  **Vectorización:** Se empleó la técnica **TF-IDF** (Frecuencia de Término - Frecuencia Inversa de Documento) para convertir el texto limpio en características numéricas aptas para los modelos de Machine Learning[cite: 34].
+4.  **Modelado y Evaluación:** Se entrenaron y compararon cuatro modelos principales contra un modelo *Dummy* de referencia[cite: 35, 37]:
     * Regresión Logística (LR) con NLTK.
     * LR con spaCy.
     * LightGBM (LGBMClassifier) con spaCy.
