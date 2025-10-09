@@ -34,7 +34,7 @@ A continuación se presenta una lista de las principales tecnologías, librería
 
 ---
 
-## 🧠 Conclusiones y Aplicación Práctica
+## 🧠 Resultados, conclusiones y Aplicación Práctica
 
 Tras la evaluación, los modelos LR y LGBM demostraron ser satisfactorios.
 
